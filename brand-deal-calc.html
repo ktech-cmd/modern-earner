@@ -1,445 +1,191 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-KE">
 <head>
-  <meta charset="UTF-8" />
-  <script>(function(){try{if(localStorage.getItem('et-theme')==='dark')document.documentElement.classList.add('dark');}catch(e){}})();</script>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Brand Deal Rate Calculator — What to Charge for Sponsored Posts | Earner Tools</title>
-  <meta name="description" content="Calculate exactly what to charge brands for sponsored posts on Instagram, TikTok, YouTube and more. Factors in followers, engagement rate, niche, and audience location." />
-  <link rel="stylesheet" href="css/style.css" />
-
-  <!-- Favicon -->
-  <link rel="icon" href="/assets/favicon.png" type="image/png" />
-  <link rel="icon" href="/assets/favicon.ico" sizes="any" />
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-
-  <!-- Open Graph -->
-  <meta property="og:type"        content="website" />
-  <meta property="og:site_name"   content="EarnerTools" />
-  <meta property="og:locale"      content="en_KE" />
-  <meta property="og:title"       content="Brand Deal Rate Calculator — What to Charge for Sponsored Posts" />
-  <meta property="og:description" content="Calculate exactly what to charge brands for sponsored posts on Instagram, TikTok, YouTube and more. Factors in followers, engagement rate, niche, and audience location." />
-  <meta property="og:url"         content="https://earnertools.co.ke/brand-deal-calc.html" />
-  <meta property="og:image"       content="https://earnertools.co.ke/assets/og-image.png" />
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card"        content="summary_large_image" />
-  <meta name="twitter:title"       content="Brand Deal Rate Calculator — What to Charge for Sponsored Posts" />
-  <meta name="twitter:description" content="Calculate exactly what to charge brands for sponsored posts on Instagram, TikTok, YouTube and more. Factors in followers, engagement rate, niche, and audience location." />
-  <meta name="twitter:image"       content="https://earnertools.co.ke/assets/og-image.png" />
-
-  <!-- Canonical -->
-  <link rel="canonical" href="https://earnertools.co.ke/brand-deal-calc.html" />
-
-  <!-- Structured data -->
+  <meta charset="UTF-8">
+  <script>(function(){var t;try{t=localStorage.getItem('et-theme')}catch(e){}if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brand deal rate calculator for creators | EarnerTools</title>
+  <meta name="description" content="Work out what to charge for a sponsored post on Instagram, TikTok, YouTube, LinkedIn or X, from your followers, engagement, niche and audience.">
+  <link rel="canonical" href="https://earnertools.co.ke/brand-deal-calc.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EarnerTools">
+  <meta property="og:locale" content="en_KE">
+  <meta property="og:title" content="Brand deal rate calculator for creators | EarnerTools">
+  <meta property="og:description" content="Work out what to charge for a sponsored post on Instagram, TikTok, YouTube, LinkedIn or X, from your followers, engagement, niche and audience.">
+  <meta property="og:url" content="https://earnertools.co.ke/brand-deal-calc.html">
+  <meta property="og:image" content="https://earnertools.co.ke/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A freelancer payslip from EarnerTools with the take-home pay highlighted">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@earnertools">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..115,400..800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Brand Deal Rate Calculator",
-    "applicationCategory": "FinanceApplication",
-    "operatingSystem": "Any",
-    "url": "https://earnertools.co.ke/brand-deal-calc.html",
-    "description": "Calculate exactly what to charge brands for sponsored posts on Instagram, TikTok, YouTube and more. Factors in followers, engagement rate, niche, and audience location.",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Brand deal rate calculator",
+      "url": "https://earnertools.co.ke/brand-deal-calc.html",
+      "description": "Work out what to charge for a sponsored post on Instagram, TikTok, YouTube, LinkedIn or X, from your followers, engagement, niche and audience.",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KES"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "EarnerTools",
+          "item": "https://earnertools.co.ke/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Brand deal rate calculator",
+          "item": "https://earnertools.co.ke/brand-deal-calc.html"
+        }
+      ]
+    }
+  ]
+}
   </script>
-
-  <style>
-
-    .rpm-note {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      margin-top: 5px;
-      font-style: italic;
-    }
-
-    #platform-note {
-      display: none;
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      font-style: italic;
-      margin-top: 6px;
-      padding: 8px 12px;
-      background: var(--accent-dim);
-      border-left: 2px solid var(--accent);
-      border-radius: 0 var(--radius-xs) var(--radius-xs) 0;
-    }
-
-    /* ── RATE RANGE ── */
-    .rate-range {
-      display: grid;
-      grid-template-columns: 1fr 1.4fr 1fr;
-      gap: 0.9rem;
-      margin-bottom: 1.25rem;
-    }
-
-    .rate-box {
-      background: var(--bg-input);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 1.1rem;
-      text-align: center;
-    }
-
-    .rate-box.mid {
-      background: var(--accent-dim);
-      border-color: var(--accent-mid);
-    }
-
-    .rate-box-label {
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.09em;
-      color: var(--text-muted);
-      margin-bottom: 7px;
-    }
-
-    .rate-box-usd {
-      font-family: 'Syne', sans-serif;
-      font-size: 1.3rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-
-    .rate-box.mid .rate-box-usd { color: var(--accent); }
-
-    .rate-box-kes {
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      margin-top: 4px;
-    }
-
-    /* ── PACKAGES ── */
-    .pkg-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0.9rem;
-    }
-
-    .pkg-item {
-      background: var(--bg-input);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 1.1rem 1.25rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-    }
-
-    .pkg-label {
-      font-size: 0.83rem;
-      color: var(--text-secondary);
-      line-height: 1.4;
-    }
-
-    .pkg-label small {
-      display: block;
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
-
-    .pkg-price {
-      text-align: right;
-      flex-shrink: 0;
-    }
-
-    .pkg-usd {
-      font-family: 'Syne', sans-serif;
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--text-primary);
-    }
-
-    .pkg-kes {
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
-
-    /* ── TIPS LIST ── */
-    #negotiation-tips {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-    }
-
-    #negotiation-tips li {
-      font-size: 0.87rem;
-      color: var(--text-secondary);
-      padding-left: 1.5rem;
-      position: relative;
-      line-height: 1.55;
-    }
-
-    #negotiation-tips li::before {
-      content: '→';
-      position: absolute;
-      left: 0;
-      color: var(--accent);
-      font-weight: 700;
-    }
-
-    /* ── INFO GRID ── */
-    .info-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0.75rem;
-    }
-
-    .info-item {
-      background: var(--bg-input);
-      border-radius: var(--radius-sm);
-      padding: 0.9rem 1rem;
-    }
-
-    .info-label {
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.07em;
-      color: var(--text-muted);
-      margin-bottom: 4px;
-    }
-
-    .info-val {
-      font-size: 0.9rem;
-      font-weight: 500;
-      color: var(--text-primary);
-    }
-
-    @media (max-width: 640px) {
-      .rate-range { grid-template-columns: 1fr; }
-      .pkg-grid   { grid-template-columns: 1fr; }
-      .info-grid  { grid-template-columns: 1fr; }
-    }
-  </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="20 20 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><circle cx="80" cy="80" r="46"/><path d="M55 95 72 78l14 12 22-28M92 62h16v16"/></g></svg>EarnerTools</a>
+    <nav class="site-nav" id="site-nav" aria-label="Tools">
+      <ul>
+        <li><a href="freelance-calc.html">Take-home pay</a></li>
+        <li><a href="rate-calc.html">Hourly rate</a></li>
+        <li><a href="brand-deal-calc.html" aria-current="page">Brand deals</a></li>
+        <li><a href="youtube-calc.html">YouTube</a></li>
+        <li><a href="crypto-calc.html">USDT to KES</a></li>
+        <li><a href="mpesa-fees.html">M-PESA fees</a></li>
+      </ul>
+    </nav>
+    <button class="plain-btn" id="theme-btn" type="button">Dark mode</button>
+    <button class="plain-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  </div>
+</header>
 
-<!-- ── NAV ── -->
-<nav>
-  <a href="index.html" class="nav-logo"><svg class="nav-logo-icon" viewBox="0 0 160 160" width="24" height="24" aria-hidden="true"><circle cx="80" cy="80" r="46" fill="none" stroke="currentColor" stroke-width="10"/><path d="M 55 95 L 72 78 L 86 90 L 108 62" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M 92 62 L 108 62 L 108 78" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="nav-logo-text">Earner<span>Tools</span></span></a>
-  <ul class="nav-links">
-    <li><a href="freelance-calc.html">Freelance Calculator</a></li>
-    <li><a href="youtube-calc.html">YouTube/AdSense</a></li>
-    <li><a href="rate-calc.html">Rate Calculator</a></li>
-    <li><a href="brand-deal-calc.html" class="active">Brand Deals</a></li>
-    <li><a href="crypto-calc.html">Crypto</a></li>
-    <li><a href="about.html">About</a></li>
-  </ul>
-  <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">
-    <span class="icon">☀️</span>
-    <span class="label">Light</span>
-  </button>
-</nav>
-
-<!-- ── HERO ── -->
-<section class="page-hero">
-  <div class="hero-tag">🤝 Instagram · TikTok · YouTube · LinkedIn</div>
-  <h1>What should you charge<br>for a <em>brand deal?</em></h1>
-  <p>Stop guessing. Enter your stats and get a data-backed rate to charge brands for sponsored content — across every major platform.</p>
+<main id="main">
+<div class="wrap">
+  <div class="page-top">
+    <h1>What should you charge a brand?</h1>
+    <p class="lede">Get a fair price, a floor to walk away from, and a number to open with.</p>
+  </div>
+  <div class="calc">
+    <form id="calc" novalidate autocomplete="off">
+      <div class="field half">
+        <label for="followers">Followers</label>
+        <div class="control"><input type="number" inputmode="decimal" id="followers" name="followers" data-name="a follower count" value="25000" min="1000" max="500000000" step="any" required aria-describedby="followers-error"></div>
+        <p class="field-error" id="followers-error" data-for="followers" hidden></p>
+      </div>
+      <div class="field half">
+        <label for="engagement">Engagement rate</label>
+        <div class="control"><input type="number" inputmode="decimal" id="engagement" name="engagement" data-name="a rate" value="4.5" min="0.1" max="100" step="any" required aria-describedby="engagement-error"><span aria-hidden="true">%</span></div>
+        <p class="field-error" id="engagement-error" data-for="engagement" hidden></p>
+      </div>
+      <p class="hint field">Engagement is likes plus comments, divided by followers, times 100. Average your last ten posts.</p>
+      <div class="field">
+        <label for="post">What the brand wants</label>
+        <div class="control"><select id="post" name="post"></select></div>
+      </div>
+      <div class="field">
+        <label for="niche">Your niche</label>
+        <div class="control"><select id="niche" name="niche"></select></div>
+      </div>
+      <div class="field">
+        <label for="audience">Where most followers live</label>
+        <div class="control"><select id="audience" name="audience"></select></div>
+      </div>
+      <div class="field">
+        <label for="rate">Exchange rate</label>
+        <div class="control"><span aria-hidden="true">$1 =</span><input type="number" inputmode="decimal" id="rate" name="rate" data-name="an exchange rate" value="130" min="1" step="any" required aria-describedby="rate-error rate-hint"><span aria-hidden="true">KES</span></div>
+        <p class="field-error" id="rate-error" data-for="rate" hidden></p>
+        <p class="hint" id="rate-hint">Loading today’s rate.</p>
+      </div>
+    </form>
+    <div class="slip-col">
+    <section class="slip" id="slip" aria-label="Your quote">
+      <div class="slip-sheet">
+        <div class="slip-head"><h2>Your quote</h2><p>For one piece</p></div>
+        <noscript><p class="slip-note">This calculator needs JavaScript turned on.</p></noscript>
+        <dl class="rows"></dl>
+        <p class="net"></p>
+        <p class="slip-note" hidden></p>
+        <div class="slip-actions">
+          <button type="button" class="plain-btn" data-act="copy">Copy figures</button>
+          <button type="button" class="plain-btn" data-act="link">Copy link</button>
+          <button type="button" class="plain-btn" data-act="print">Print</button>
+        </div>
+      </div>
+    </section>
+    <p class="sr-only" id="slip-live" aria-live="polite"></p>
+    </div>
+  </div>
+</div>
+<section class="band">
+  <div class="wrap split">
+    <h2>Packages to offer</h2>
+    <div>
+      <div class="table-scroll"><table class="data"><thead><tr><th scope="col">Package</th><th scope="col" class="num">USD</th><th scope="col" class="num">KES</th></tr></thead><tbody id="packages"></tbody></table></div>
+    </div>
+  </div>
 </section>
-
-<!-- ── MAIN ── -->
-<main class="main-container">
-
-  <!-- INPUTS -->
-  <div class="card">
-    <div class="card-title">Your Creator Profile</div>
-
-    <div class="form-grid">
-
-      <div class="form-group">
-        <label for="followers">Follower / Subscriber Count</label>
-        <input type="number" id="followers" placeholder="e.g. 25000" min="1000" />
-      </div>
-
-      <div class="form-group">
-        <label for="engagement-rate">
-          Engagement Rate (%)
-          <span style="color:var(--text-muted); font-weight:400"> — likes+comments ÷ followers × 100</span>
-        </label>
-        <input type="number" id="engagement-rate" placeholder="e.g. 4.5" min="0.1" step="0.1" />
-      </div>
-
-      <div class="form-group full">
-        <label for="platform">Platform & Content Type</label>
-        <div class="select-wrapper">
-          <select id="platform">
-            <option value="" disabled selected>— Select platform —</option>
-          </select>
-        </div>
-        <span id="platform-note"></span>
-      </div>
-
-      <div class="form-group">
-        <label for="niche">Your Niche</label>
-        <div class="select-wrapper">
-          <select id="niche"></select>
-        </div>
-      </div>
-
-      <div class="form-group">
-        <label for="audience-location">Primary Audience Location</label>
-        <div class="select-wrapper">
-          <select id="audience-location"></select>
-        </div>
-      </div>
-
-      <div class="form-group full">
-        <label for="usd-rate">USD → KES Rate</label>
-        <input type="number" id="usd-rate" placeholder="129.5 (default)" min="1" step="0.1" />
-      </div>
-
+<section class="band">
+  <div class="wrap split">
+    <h2>Before you reply to the brand</h2>
+    <div>
+      <div class="prose"><ul id="tips"></ul></div>
     </div>
-
-    <p id="error-msg" style="display:none;" class="error-msg"></p>
-
-    <button class="btn-calculate" onclick="calculate()">
-      Calculate My Brand Deal Rate →
-    </button>
   </div>
-
-  <!-- RESULTS -->
-  <div id="results">
-
-    <!-- Rate range -->
-    <div class="card">
-      <div class="updated-badge">✓ Industry benchmarks 2025/2026</div>
-      <div class="card-title">Your Sponsored Post Rate</div>
-
-      <div class="rate-range">
-        <div class="rate-box">
-          <div class="rate-box-label">Minimum</div>
-          <div class="rate-box-usd" id="stat-rate-low">—</div>
-          <div class="rate-box-kes" id="stat-kes-low">—</div>
-        </div>
-        <div class="rate-box mid">
-          <div class="rate-box-label">Recommended Rate</div>
-          <div class="rate-box-usd" id="stat-rate-mid">—</div>
-          <div class="rate-box-kes" id="stat-kes-mid">—</div>
-        </div>
-        <div class="rate-box">
-          <div class="rate-box-label">Premium Rate</div>
-          <div class="rate-box-usd" id="stat-rate-high">—</div>
-          <div class="rate-box-kes" id="stat-kes-high">—</div>
-        </div>
-      </div>
-
-      <p style="font-size:0.8rem; color:var(--text-muted); text-align:center;">
-        Start at the recommended rate. Move to premium once you have 3+ successful brand partnerships.
-      </p>
+</section>
+<section class="band">
+  <div class="wrap split">
+    <h2>Common questions</h2>
+    <div>
+      <details><summary>How is the rate worked out?</summary><p>Each format has a base price per 1,000 followers. That is adjusted for engagement, niche and audience country. Every multiplier is shown on the slip, so you can see what moves your price.</p><p>Followers beyond 50,000 add less each, because brands pay less per head for larger accounts.</p></details>
+      <details><summary>How reliable are these figures?</summary><p>Treat them as a starting point. They are benchmarks, not published prices, and real deals vary widely with the brand, the brief and your track record.</p></details>
+      <details><summary>Should I accept free products as payment?</summary><p>Only if you would have bought the product anyway. Products do not pay rent, and what you receive in kind can still count as income for tax.</p></details>
+      <details><summary>Do I pay tax on brand deals?</summary><p>Yes, it is income. Add it to your other earnings in <a href="freelance-calc.html">the take-home calculator</a>. A Kenyan brand may withhold part of the fee for KRA, so ask for the certificate.</p></details>
     </div>
-
-    <!-- Package rates -->
-    <div class="card">
-      <div class="card-title">Package Rates to Offer Brands</div>
-      <div class="pkg-grid">
-
-        <div class="pkg-item">
-          <div class="pkg-label">
-            Single Post
-            <small>One-off sponsored content</small>
-          </div>
-          <div class="pkg-price">
-            <div class="pkg-usd" id="pkg-single">—</div>
-            <div class="pkg-kes" id="pkg-single-kes">—</div>
-          </div>
-        </div>
-
-        <div class="pkg-item">
-          <div class="pkg-label">
-            3-Post Bundle
-            <small>Slight discount, more commitment</small>
-          </div>
-          <div class="pkg-price">
-            <div class="pkg-usd" id="pkg-bundle">—</div>
-            <div class="pkg-kes" id="pkg-bundle-kes">—</div>
-          </div>
-        </div>
-
-        <div class="pkg-item">
-          <div class="pkg-label">
-            Monthly Retainer
-            <small>Ongoing partnership (4 posts/mo)</small>
-          </div>
-          <div class="pkg-price">
-            <div class="pkg-usd" id="pkg-monthly">—</div>
-            <div class="pkg-kes" id="pkg-monthly-kes">—</div>
-          </div>
-        </div>
-
-        <div class="pkg-item">
-          <div class="pkg-label">
-            Niche Exclusivity
-            <small>No competitor brands for 30 days</small>
-          </div>
-          <div class="pkg-price">
-            <div class="pkg-usd" id="pkg-exclusive">—</div>
-            <div class="pkg-kes" id="pkg-exclusive-kes">—</div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- Your profile breakdown -->
-    <div class="card">
-      <div class="card-title">Rate Breakdown</div>
-      <div class="info-grid">
-        <div class="info-item">
-          <div class="info-label">Platform</div>
-          <div class="info-val" id="bd-platform">—</div>
-        </div>
-        <div class="info-item">
-          <div class="info-label">Niche</div>
-          <div class="info-val" id="bd-niche">—</div>
-        </div>
-        <div class="info-item">
-          <div class="info-label">Followers</div>
-          <div class="info-val" id="bd-followers">—</div>
-        </div>
-        <div class="info-item">
-          <div class="info-label">Engagement Rate</div>
-          <div class="info-val" id="bd-engagement">—</div>
-        </div>
-        <div class="info-item">
-          <div class="info-label">Audience Location</div>
-          <div class="info-val" id="bd-location">—</div>
-        </div>
-        <div class="info-item">
-          <div class="info-label">Location Multiplier</div>
-          <div class="info-val" id="bd-loc-mult">—</div>
-        </div>
-        <div class="info-item">
-          <div class="info-label">Niche Premium</div>
-          <div class="info-val" id="bd-niche-mult">—</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Negotiation tips -->
-    <div class="card">
-      <div class="card-title">Negotiation Tips — For You Specifically</div>
-      <ul id="negotiation-tips"></ul>
-    </div>
-
-    <div class="disclaimer">
-      <strong>⚠ These are benchmarks, not guarantees.</strong> Brand deal rates vary widely based on your portfolio, relationship with the brand, content quality, and negotiation. Use these figures as a starting point — experienced creators often charge 2–5× these rates. Data based on industry reports from Influencer Marketing Hub, Creator IQ, and Later (2025/2026).
-    </div>
-
   </div>
-
+</section>
 </main>
 
-<footer>
-  <p>© 2026 EarnerTools · <a href="privacy-policy.html">Privacy Policy</a> · <a href="about.html">About</a></p>
-</footer>
+<a class="netbar" id="netbar" href="#slip"><span></span><b></b></a>
 
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Estimates to help you plan, not tax or financial advice. Your figures are worked out in your browser and are not sent to us.</p>
+    <ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="privacy-policy.html">Privacy policy</a></li>
+      <li><a href="mailto:earnertools@outlook.com">Report a wrong figure</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="js/core.js"></script>
+<script src="js/ui.js"></script>
 <script src="js/brand-deal.js"></script>
-<script src="js/theme.js"></script>
 </body>
 </html>

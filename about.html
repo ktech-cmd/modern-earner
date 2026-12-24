@@ -1,131 +1,106 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-KE">
 <head>
-  <meta charset="UTF-8" />
-  <script>(function(){try{if(localStorage.getItem('et-theme')==='dark')document.documentElement.classList.add('dark');}catch(e){}})();</script>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About Earner Tools — Financial Calculators for Freelancers & Creators</title>
-  <meta name="description" content="Earner Tools builds free, verified financial calculators designed for freelancers, content creators, and remote digital earners in Kenya and worldwide." />
-  <link rel="stylesheet" href="css/style.css" />
-
-  <!-- Favicon -->
-  <link rel="icon" href="/assets/favicon.png" type="image/png" />
-  <link rel="icon" href="/assets/favicon.ico" sizes="any" />
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-
-  <!-- Open Graph -->
-  <meta property="og:type"        content="website" />
-  <meta property="og:site_name"   content="EarnerTools" />
-  <meta property="og:locale"      content="en_KE" />
-  <meta property="og:title"       content="About Earner Tools — Financial Calculators for Freelancers & Creators" />
-  <meta property="og:description" content="Earner Tools builds free, verified financial calculators designed for freelancers, content creators, and remote digital earners in Kenya and worldwide." />
-  <meta property="og:url"         content="https://earnertools.co.ke/about.html" />
-  <meta property="og:image"       content="https://earnertools.co.ke/assets/og-image.png" />
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card"        content="summary_large_image" />
-  <meta name="twitter:title"       content="About Earner Tools — Financial Calculators for Freelancers & Creators" />
-  <meta name="twitter:description" content="Earner Tools builds free, verified financial calculators designed for freelancers, content creators, and remote digital earners in Kenya and worldwide." />
-  <meta name="twitter:image"       content="https://earnertools.co.ke/assets/og-image.png" />
-
-  <!-- Canonical -->
-  <link rel="canonical" href="https://earnertools.co.ke/about.html" />
+  <meta charset="UTF-8">
+  <script>(function(){var t;try{t=localStorage.getItem('et-theme')}catch(e){}if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About EarnerTools and how the figures are worked out</title>
+  <meta name="description" content="Who EarnerTools is for, how each calculator works, where the rates come from and how to report a wrong figure.">
+  <link rel="canonical" href="https://earnertools.co.ke/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EarnerTools">
+  <meta property="og:locale" content="en_KE">
+  <meta property="og:title" content="About EarnerTools and how the figures are worked out">
+  <meta property="og:description" content="Who EarnerTools is for, how each calculator works, where the rates come from and how to report a wrong figure.">
+  <meta property="og:url" content="https://earnertools.co.ke/about.html">
+  <meta property="og:image" content="https://earnertools.co.ke/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A freelancer payslip from EarnerTools with the take-home pay highlighted">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@earnertools">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..115,400..800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-<nav>
-  <a href="index.html" class="nav-logo"><svg class="nav-logo-icon" viewBox="0 0 160 160" width="24" height="24" aria-hidden="true"><circle cx="80" cy="80" r="46" fill="none" stroke="currentColor" stroke-width="10"/><path d="M 55 95 L 72 78 L 86 90 L 108 62" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M 92 62 L 108 62 L 108 78" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="nav-logo-text">Earner<span>Tools</span></span></a>
-  <ul class="nav-links">
-    <li><a href="freelance-calc.html">Freelance Calculator</a></li>
-    <li><a href="youtube-calc.html">YouTube/AdSense</a></li>
-    <li><a href="rate-calc.html">Rate Calculator</a></li>
-    <li><a href="brand-deal-calc.html">Brand Deals</a></li>
-    <li><a href="crypto-calc.html">Crypto → KES</a></li>
-    <li><a href="about.html" class="active">About</a></li>
-  </ul>
-  <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">
-    <span class="icon">☀️</span>
-    <span class="label">Light</span>
-  </button>
-</nav>
-
-<section class="page-hero">
-  <div class="hero-tag">👋 About Us</div>
-  <h1>Built for the<br><em>new economy</em></h1>
-  <p>Free, practical financial intelligence for people who earn independently.</p>
-</section>
-
-<main class="main-container">
-  
-  <!-- Mission Card -->
-  <div class="card" style="max-width:720px; margin:0 auto 1.5rem;">
-    <div class="card-title">Our Mission</div>
-    <p style="color:var(--text-secondary); line-height:1.85; margin-bottom:1.25rem;">
-      <strong>Earner Tools</strong> was created with a clear objective: to provide free, transparent, and accurate financial tools for freelancers, digital creators, remote contractors, and independent professionals—especially across Africa and emerging markets.
-    </p>
-    <p style="color:var(--text-secondary); line-height:1.85; margin-bottom:1.25rem;">
-      Traditional financial calculators assume a standard corporate 9-to-5 paycheck with direct domestic deductions. They fail to account for the unique financial complexities modern earners navigate every single day: tiered platform commissions (Upwork, Fiverr, Toptal), multi-currency conversions (USD to KES), mobile money withdrawal bands (M-Pesa), dynamic YouTube RPM geography tiers, and local tax legislation such as the Kenya Revenue Authority (KRA) Finance Act.
-    </p>
-    <p style="color:var(--text-secondary); line-height:1.85;">
-      We bridge this information gap by delivering fast, intuitive, and accurate calculators that reflect how you actually work and get paid.
-    </p>
-  </div>
-
-  <!-- What We Offer -->
-  <div class="card" style="max-width:720px; margin:0 auto 1.5rem;">
-    <div class="card-title">What We Build</div>
-    <div style="color:var(--text-secondary); line-height:1.85;">
-      <ul style="margin:0 0 1rem 1.25rem;">
-        <li style="margin-bottom:0.75rem;"><strong style="color:var(--text-primary)">Freelance Take-Home Calculator:</strong> Calculates exact net take-home pay after deducting platform service fees and graduated KRA income tax brackets with monthly personal relief.</li>
-        <li style="margin-bottom:0.75rem;"><strong style="color:var(--text-primary)">Freelancer Rate Calculator:</strong> Reverse-engineers your annual or monthly income target into precise hourly, daily, and project rates—accounting for non-billable overhead, vacation buffer, and taxes.</li>
-        <li style="margin-bottom:0.75rem;"><strong style="color:var(--text-primary)">YouTube & AdSense Estimator:</strong> Projects monthly and annual ad revenues based on 15 content niches and audience geographic distribution multipliers (updated for 2025/2026).</li>
-        <li style="margin-bottom:0.75rem;"><strong style="color:var(--text-primary)">Brand Deal Rate Calculator:</strong> Establishes fair pricing benchmarks for sponsored reels, TikToks, YouTube integrations, and retainers using engagement rate and audience demographics.</li>
-        <li style="margin-bottom:0.5rem;"><strong style="color:var(--text-primary)">USDT → KES Crypto Converter:</strong> Converts digital stablecoins to Kenyan Shillings with live CoinGecko rates, P2P spreads, and official M-Pesa withdrawal fee tiers.</li>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="20 20 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><circle cx="80" cy="80" r="46"/><path d="M55 95 72 78l14 12 22-28M92 62h16v16"/></g></svg>EarnerTools</a>
+    <nav class="site-nav" id="site-nav" aria-label="Tools">
+      <ul>
+        <li><a href="freelance-calc.html">Take-home pay</a></li>
+        <li><a href="rate-calc.html">Hourly rate</a></li>
+        <li><a href="brand-deal-calc.html">Brand deals</a></li>
+        <li><a href="youtube-calc.html">YouTube</a></li>
+        <li><a href="crypto-calc.html">USDT to KES</a></li>
+        <li><a href="mpesa-fees.html">M-PESA fees</a></li>
       </ul>
+    </nav>
+    <button class="plain-btn" id="theme-btn" type="button">Dark mode</button>
+    <button class="plain-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap page-top"><h1>About EarnerTools</h1><p class="lede">Free calculators for people in Kenya who earn without an employer, a payslip or an HR department.</p></div>
+<section class="band">
+  <div class="wrap split">
+    <h2>Why it exists</h2>
+    <div>
+      <div class="prose"><p>Most pay calculators assume a salary in one currency with tax already deducted. Freelancers and creators get paid in dollars or USDT, lose part of it to platforms and exchange rates, and owe KRA the rest of the story at the end of the year.</p><p>These tools put all of that on one slip, in shillings, and show every step so you can check it.</p></div>
     </div>
   </div>
-
-  <!-- Data Methodology -->
-  <div class="card" style="max-width:720px; margin:0 auto 1.5rem;">
-    <div class="card-title">Data Methodology & Transparency</div>
-    <p style="color:var(--text-secondary); line-height:1.85; margin-bottom:1.25rem;">
-      We take data integrity seriously. Our calculation models are rigorously maintained and cross-referenced with primary authoritative sources:
-    </p>
-    <ul style="color:var(--text-secondary); line-height:1.85; margin:0 0 1.25rem 1.25rem;">
-      <li style="margin-bottom:0.5rem;"><strong>Taxation:</strong> Directly mapped to official Kenya Revenue Authority (KRA) PAYE brackets and legislative schedules, including Finance Act 2026.</li>
-      <li style="margin-bottom:0.5rem;"><strong>Exchange Rates:</strong> Connected via public API endpoints to CoinGecko for live crypto valuation, complemented by bank and P2P spread modeling.</li>
-      <li style="margin-bottom:0.5rem;"><strong>Payment & Mobile Money Fees:</strong> Sourced from published Safaricom M-Pesa tariff schedules and official platform terms (Upwork, Fiverr, Toptal).</li>
-      <li style="margin-bottom:0.5rem;"><strong>Creator Benchmarks:</strong> Synthesized from global influencer and creator economy industry reports (CreatorIQ, Influencer Marketing Hub, YouTube partner analytics).</li>
-    </ul>
-    <p style="color:var(--text-secondary); line-height:1.85; font-size:0.9rem;">
-      <em>Disclaimer: Earner Tools provides financial estimates and analytical calculators for guidance and educational purposes only. It should not be considered formal legal or certified financial advice. Always consult a certified tax professional for official filing obligations.</em>
-    </p>
+</section>
+<section class="band">
+  <div class="wrap split">
+    <h2>How each figure is worked out</h2>
+    <div>
+      <div class="prose">
+        <h3>Take-home pay</h3><p>Platform fees, payout costs and business expenses come off first. Income tax applies to the profit that is left, using KRA’s monthly bands and KES 2,400 personal relief. SHA is estimated at 2.75% of profit.</p>
+        <h3>Hourly rate</h3><p>The same sum in reverse: we find the profit that leaves your target after tax, add your costs, and divide by the hours you can bill.</p>
+        <h3>YouTube</h3><p>Views divided by 1,000, times RPM. The RPM ranges by niche and country are rough industry benchmarks. Your own RPM from YouTube Studio is always better.</p>
+        <h3>Brand deals</h3><p>A base price per 1,000 followers for each format, adjusted for engagement, niche and audience country. These are benchmarks too. No official price list exists.</p>
+        <h3>USDT and M-PESA</h3><p>The live market rate comes from CoinGecko. You enter the offer and fees you see, and we add excise duty on fees and Safaricom’s published withdrawal charge.</p>
+        <h3>When we last checked</h3><p>Tax rates, platform fees and tariffs were last checked on 24 December 2026. Rates change, so confirm anything important with KRA, SHA, Safaricom or your platform.</p>
+      </div>
+    </div>
   </div>
-
-  <!-- Privacy First -->
-  <div class="card" style="max-width:720px; margin:0 auto 1.5rem;">
-    <div class="card-title">Privacy by Design</div>
-    <p style="color:var(--text-secondary); line-height:1.85;">
-      We believe your financial situation is your personal business. <strong>All formulas execute 100% inside your web browser.</strong> Earner Tools does not collect, record, track, or sell your revenue inputs, rate quotes, or calculation results.
-    </p>
+</section>
+<section class="band">
+  <div class="wrap split">
+    <h2>What this is not</h2>
+    <div>
+      <div class="prose"><p>The results are estimates for planning. They are not tax, legal or financial advice. For your return, use iTax or a licensed tax agent.</p></div>
+    </div>
   </div>
-
-  <!-- Contact Us -->
-  <div class="card" style="max-width:720px; margin:0 auto;">
-    <div class="card-title">Get in Touch</div>
-    <p style="color:var(--text-secondary); line-height:1.85; margin-bottom:0.75rem;">
-      Have a question, feedback, feature suggestion, or discovered a data discrepancy? We welcome input from our community of earners.
-    </p>
-    <p style="color:var(--text-secondary); line-height:1.85;">
-      Contact us directly at: <a href="mailto:earnertools@outlook.com" style="color:var(--accent); text-decoration:underline;"><strong>earnertools@outlook.com</strong></a>
-    </p>
+</section>
+<section class="band">
+  <div class="wrap split">
+    <h2>Contact</h2>
+    <div>
+      <div class="prose"><p>Found a figure that looks wrong, or need a tool that is not here? Email <a href="mailto:earnertools@outlook.com">earnertools@outlook.com</a>. If it is a rate, include a link to the source and we can fix it faster.</p></div>
+    </div>
   </div>
-
+</section>
 </main>
 
-<footer>
-  <p>© 2026 EarnerTools · <a href="privacy-policy.html">Privacy Policy</a> · <a href="about.html">About</a></p>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Estimates to help you plan, not tax or financial advice. Your figures are worked out in your browser and are not sent to us.</p>
+    <ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="privacy-policy.html">Privacy policy</a></li>
+      <li><a href="mailto:earnertools@outlook.com">Report a wrong figure</a></li>
+    </ul>
+  </div>
 </footer>
-<script src="js/theme.js"></script>
+<script src="js/core.js"></script>
+<script src="js/ui.js"></script>
 </body>
 </html>

@@ -1,345 +1,202 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-KE">
 <head>
-  <meta charset="UTF-8" />
-  <script>(function(){try{if(localStorage.getItem('et-theme')==='dark')document.documentElement.classList.add('dark');}catch(e){}})();</script>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>USDT to KES Converter — M-Pesa Withdrawal Fees Included | Earner Tools</title>
-  <meta name="description" content="Convert USDT to Kenyan Shillings (KES) with real M-Pesa withdrawal fees factored in. Compare Binance P2P, Yellow Card, Paxful and more. Free tool." />
-  <link rel="stylesheet" href="css/style.css" />
-
-  <!-- Favicon -->
-  <link rel="icon" href="/assets/favicon.png" type="image/png" />
-  <link rel="icon" href="/assets/favicon.ico" sizes="any" />
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-
-  <!-- Open Graph -->
-  <meta property="og:type"        content="website" />
-  <meta property="og:site_name"   content="EarnerTools" />
-  <meta property="og:locale"      content="en_KE" />
-  <meta property="og:title"       content="USDT to KES Converter — M-Pesa Withdrawal Fees Included" />
-  <meta property="og:description" content="Convert USDT to Kenyan Shillings (KES) with real M-Pesa withdrawal fees factored in. Compare Binance P2P, Yellow Card, Paxful and more. Free tool." />
-  <meta property="og:url"         content="https://earnertools.co.ke/crypto-calc.html" />
-  <meta property="og:image"       content="https://earnertools.co.ke/assets/og-image.png" />
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card"        content="summary_large_image" />
-  <meta name="twitter:title"       content="USDT to KES Converter — M-Pesa Withdrawal Fees Included" />
-  <meta name="twitter:description" content="Convert USDT to Kenyan Shillings (KES) with real M-Pesa withdrawal fees factored in. Compare Binance P2P, Yellow Card, Paxful and more. Free tool." />
-  <meta name="twitter:image"       content="https://earnertools.co.ke/assets/og-image.png" />
-
-  <!-- Canonical -->
-  <link rel="canonical" href="https://earnertools.co.ke/crypto-calc.html" />
-
-  <!-- Structured data -->
+  <meta charset="UTF-8">
+  <script>(function(){var t;try{t=localStorage.getItem('et-theme')}catch(e){}if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>USDT to KES calculator with M-PESA fees | EarnerTools</title>
+  <meta name="description" content="Convert USDT to Kenyan shillings and see what reaches your hand after the P2P offer rate, platform fees, excise duty and the M-PESA withdrawal charge.">
+  <link rel="canonical" href="https://earnertools.co.ke/crypto-calc.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EarnerTools">
+  <meta property="og:locale" content="en_KE">
+  <meta property="og:title" content="USDT to KES calculator with M-PESA fees | EarnerTools">
+  <meta property="og:description" content="Convert USDT to Kenyan shillings and see what reaches your hand after the P2P offer rate, platform fees, excise duty and the M-PESA withdrawal charge.">
+  <meta property="og:url" content="https://earnertools.co.ke/crypto-calc.html">
+  <meta property="og:image" content="https://earnertools.co.ke/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A freelancer payslip from EarnerTools with the take-home pay highlighted">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@earnertools">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..115,400..800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "USDT to KES Converter",
-    "applicationCategory": "FinanceApplication",
-    "operatingSystem": "Any",
-    "url": "https://earnertools.co.ke/crypto-calc.html",
-    "description": "Convert USDT to Kenyan Shillings (KES) with real M-Pesa withdrawal fees factored in. Compare Binance P2P, Yellow Card, Paxful and more.",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "USDT to KES calculator",
+      "url": "https://earnertools.co.ke/crypto-calc.html",
+      "description": "Convert USDT to Kenyan shillings and see what reaches your hand after the P2P offer rate, platform fees, excise duty and the M-PESA withdrawal charge.",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KES"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "EarnerTools",
+          "item": "https://earnertools.co.ke/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "USDT to KES calculator",
+          "item": "https://earnertools.co.ke/crypto-calc.html"
+        }
+      ]
+    }
+  ]
+}
   </script>
-
-  <style>
-    .rate-status-box {
-      background: var(--bg-input);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 12px 16px;
-      font-size: 0.85rem;
-      margin-bottom: 1.5rem;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .rate-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--accent);
-      flex-shrink: 0;
-      animation: pulse 2s infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 1; }
-      50%       { opacity: 0.3; }
-    }
-
-    #platform-note {
-      display: none;
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      font-style: italic;
-      margin-top: 6px;
-    }
-
-    .result-hero {
-      text-align: center;
-      padding: 2rem 1rem;
-      background: var(--accent-dim);
-      border: 1px solid var(--accent-mid);
-      border-radius: var(--radius-sm);
-      margin-bottom: 1.5rem;
-    }
-
-    .result-hero-label {
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--accent);
-      margin-bottom: 10px;
-    }
-
-    .result-hero-amount {
-      font-family: 'Syne', sans-serif;
-      font-size: clamp(2rem, 6vw, 3rem);
-      font-weight: 800;
-      color: var(--accent);
-      line-height: 1;
-    }
-
-    .result-hero-sub {
-      font-size: 0.88rem;
-      color: var(--text-muted);
-      margin-top: 8px;
-    }
-
-    .mini-stats {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 0.75rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .mini-stat {
-      background: var(--bg-input);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 0.9rem;
-      text-align: center;
-    }
-
-    .mini-stat-label {
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.07em;
-      color: var(--text-muted);
-      margin-bottom: 5px;
-    }
-
-    .mini-stat-val {
-      font-family: 'Syne', sans-serif;
-      font-size: 0.95rem;
-      font-weight: 700;
-    }
-
-    .compare-table {
-      width: 100%;
-      border-collapse: collapse;
-    }
-
-    .compare-table th {
-      text-align: left;
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.07em;
-      color: var(--text-muted);
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .compare-table td {
-      padding: 11px 0;
-      font-size: 0.88rem;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .compare-table tr:last-child td { border-bottom: none; }
-
-    @media (max-width: 640px) {
-      .mini-stats { grid-template-columns: 1fr 1fr; }
-    }
-  </style>
-  
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="20 20 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><circle cx="80" cy="80" r="46"/><path d="M55 95 72 78l14 12 22-28M92 62h16v16"/></g></svg>EarnerTools</a>
+    <nav class="site-nav" id="site-nav" aria-label="Tools">
+      <ul>
+        <li><a href="freelance-calc.html">Take-home pay</a></li>
+        <li><a href="rate-calc.html">Hourly rate</a></li>
+        <li><a href="brand-deal-calc.html">Brand deals</a></li>
+        <li><a href="youtube-calc.html">YouTube</a></li>
+        <li><a href="crypto-calc.html" aria-current="page">USDT to KES</a></li>
+        <li><a href="mpesa-fees.html">M-PESA fees</a></li>
+      </ul>
+    </nav>
+    <button class="plain-btn" id="theme-btn" type="button">Dark mode</button>
+    <button class="plain-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  </div>
+</header>
 
-<nav>
-  <a href="index.html" class="nav-logo"><svg class="nav-logo-icon" viewBox="0 0 160 160" width="24" height="24" aria-hidden="true"><circle cx="80" cy="80" r="46" fill="none" stroke="currentColor" stroke-width="10"/><path d="M 55 95 L 72 78 L 86 90 L 108 62" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M 92 62 L 108 62 L 108 78" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="nav-logo-text">Earner<span>Tools</span></span></a>
-  <ul class="nav-links">
-    <li><a href="freelance-calc.html">Freelance Calculator</a></li>
-    <li><a href="youtube-calc.html">YouTube/AdSense</a></li>
-    <li><a href="rate-calc.html">Rate CaCalculatorlc</a></li>
-    <li><a href="brand-deal-calc.html">Brand Deals</a></li>
-    <li><a href="crypto-calc.html" class="active">Crypto → KES</a></li>
-    <li><a href="about.html">About</a></li>
-    </ul>
-    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">
-      <span class="icon">☀️</span>
-      <span class="label">Light</span>
-    </button>
-</nav>
-
-<section class="page-hero">
-  <div class="hero-tag">₿ USDT → KES · M-Pesa Fees Included</div>
-  <h1>How much KES will<br>you <em>actually receive?</em></h1>
-  <p>Convert USDT to KES with real platform fees and M-Pesa withdrawal costs factored in — not just the spot rate.</p>
+<main id="main">
+<div class="wrap">
+  <div class="page-top">
+    <h1>How many shillings will your USDT become?</h1>
+    <p class="lede">The market rate is not what you get. Enter the offer in front of you and see the real figure.</p>
+  </div>
+  <div class="calc">
+    <form id="calc" novalidate autocomplete="off">
+      <div class="field">
+        <label for="amount">Amount to sell</label>
+        <div class="control"><input type="number" inputmode="decimal" id="amount" name="amount" data-name="an amount" value="500" min="0.01" max="100000000" step="any" required aria-describedby="amount-error"><span aria-hidden="true">USDT</span></div>
+        <p class="field-error" id="amount-error" data-for="amount" hidden></p>
+      </div>
+      <div class="field half">
+        <label for="market">Market rate</label>
+        <div class="control"><input type="number" inputmode="decimal" id="market" name="market" data-name="a rate" value="130" min="1" step="any" required aria-describedby="market-error market-hint"><span aria-hidden="true">KES</span></div>
+        <p class="field-error" id="market-error" data-for="market" hidden></p>
+        <p class="hint" id="market-hint">Loading the live rate.</p>
+      </div>
+      <div class="field half">
+        <label for="offer">Rate you are offered</label>
+        <div class="control"><input type="number" inputmode="decimal" id="offer" name="offer" data-name="a rate" value="127.40" min="1" step="any" required aria-describedby="offer-error offer-hint"><span aria-hidden="true">KES</span></div>
+        <p class="field-error" id="offer-error" data-for="offer" hidden></p>
+        <p class="hint" id="offer-hint">Assumed 2% under market until you type the buyer’s rate.</p>
+      </div>
+      <div class="field half">
+        <label for="fee">Platform fee</label>
+        <div class="control"><input type="number" inputmode="decimal" id="fee" name="fee" data-name="a fee" value="0.1" min="0" max="50" step="any" aria-describedby="fee-error fee-hint"><span aria-hidden="true">%</span></div>
+        <p class="field-error" id="fee-error" data-for="fee" hidden></p>
+        <p class="hint" id="fee-hint">Your app shows this before you confirm.</p>
+      </div>
+      <div class="field half">
+        <label for="flat">Network fee</label>
+        <div class="control"><input type="number" inputmode="decimal" id="flat" name="flat" data-name="a fee" value="1" min="0" step="any" aria-describedby="flat-error flat-hint"><span aria-hidden="true">USDT</span></div>
+        <p class="field-error" id="flat-error" data-for="flat" hidden></p>
+        <p class="hint" id="flat-hint">For moving USDT to the platform. 0 if it is already there.</p>
+      </div>
+      <fieldset>
+        <legend class="group-label">What you want at the end</legend>
+        <div class="choices">
+          <label><input type="radio" name="out" value="cash" checked><span>Cash from an agent</span></label>
+          <label><input type="radio" name="out" value="wallet"><span>Money in M-PESA</span></label>
+        </div>
+      </fieldset>
+    </form>
+    <div class="slip-col">
+    <section class="slip" id="slip" aria-label="Your cash-out">
+      <div class="slip-sheet">
+        <div class="slip-head"><h2>Your cash-out</h2><p>USDT to KES</p></div>
+        <noscript><p class="slip-note">This calculator needs JavaScript turned on.</p></noscript>
+        <dl class="rows"></dl>
+        <p class="net"></p>
+        <p class="slip-note" hidden></p>
+        <div class="slip-actions">
+          <button type="button" class="plain-btn" data-act="copy">Copy figures</button>
+          <button type="button" class="plain-btn" data-act="link">Copy link</button>
+          <button type="button" class="plain-btn" data-act="print">Print</button>
+        </div>
+      </div>
+    </section>
+    <p class="sr-only" id="slip-live" aria-live="polite"></p>
+    </div>
+  </div>
+</div>
+<section class="band">
+  <div class="wrap split">
+    <h2>How much the offer matters</h2>
+    <div>
+      <div class="table-scroll"><table class="data"><caption>The same USDT, sold at different rates</caption><thead><tr><th scope="col">Offer</th><th scope="col" class="num">KES for 1 USDT</th><th scope="col" class="num">You end up with</th></tr></thead><tbody id="offers"></tbody></table></div>
+    </div>
+  </div>
 </section>
-
-<main class="main-container">
-
-  <!-- INPUTS -->
-  <div class="card">
-    <div class="card-title">Conversion Details</div>
-
-    <!-- Live rate status -->
-    <div class="rate-status-box">
-      <div class="rate-dot"></div>
-      <span id="rate-status">Connecting to live rates...</span>
+<section class="band">
+  <div class="wrap split">
+    <h2>Selling safely</h2>
+    <div>
+      <div class="prose"><ul>
+        <li>Open your M-PESA app or check your balance before you release USDT. Do not rely on an SMS or a screenshot, because both can be faked.</li>
+        <li>Check that the name on the M-PESA payment matches the buyer’s verified name on the platform.</li>
+        <li>Keep the chat and the trade on the platform. A buyer who wants to move to WhatsApp is avoiding its protection.</li>
+        <li>Test a new buyer or network with a small amount first. Sending USDT on the wrong network can lose it.</li>
+      </ul></div>
     </div>
-
-    <div class="form-grid">
-
-      <div class="form-group">
-        <label for="usdt-amount">Amount (USDT)</label>
-        <input type="number" id="usdt-amount" placeholder="e.g. 500" min="0" step="0.01" />
-      </div>
-
-      <div class="form-group">
-        <label for="manual-rate">Override Rate (KES per USDT)</label>
-        <input type="number" id="manual-rate" placeholder="Leave blank for live rate" min="1" step="0.1" />
-      </div>
-
-      <div class="form-group full">
-        <label for="platform">Withdrawal Platform</label>
-        <div class="select-wrapper">
-          <select id="platform">
-            <option value="" disabled selected>— Select platform —</option>
-          </select>
-        </div>
-        <span id="platform-note"></span>
-      </div>
-
-    </div>
-
-    <p id="error-msg" style="display:none; color:var(--danger); font-size:0.88rem; margin-top:1rem;"></p>
-
-    <button class="btn-calculate" onclick="calculate()">
-      Convert to KES →
-    </button>
   </div>
-
-  <!-- RESULTS -->
-  <div id="results">
-
-    <div class="card">
-      <div class="updated-badge">✓ Platform fees verified — 2025</div>
-
-      <!-- Hero result -->
-      <div class="result-hero">
-        <div class="result-hero-label">You Will Receive</div>
-        <div class="result-hero-amount" id="stat-net-kes">—</div>
-        <div class="result-hero-sub">After all fees and spreads</div>
-      </div>
-
-      <!-- Mini stats -->
-      <div class="mini-stats">
-        <div class="mini-stat">
-          <div class="mini-stat-label">Spot Rate</div>
-          <div class="mini-stat-val" id="stat-spot">—</div>
-        </div>
-        <div class="mini-stat">
-          <div class="mini-stat-label">Effective Rate</div>
-          <div class="mini-stat-val" id="stat-effective">—</div>
-        </div>
-        <div class="mini-stat">
-          <div class="mini-stat-label">Total Fees</div>
-          <div class="mini-stat-val" id="stat-fees-usd">—</div>
-        </div>
-        <div class="mini-stat">
-          <div class="mini-stat-label">Fee % of Total</div>
-          <div class="mini-stat-val" id="stat-fees-pct">—</div>
-        </div>
-      </div>
+</section>
+<section class="band">
+  <div class="wrap split">
+    <h2>Common questions</h2>
+    <div>
+      <details><summary>What is the excise duty line?</summary><p>Since July 2025 Kenya charges 10% excise duty on fees taken by virtual asset service providers. It applies to the fee, not to the amount you sell. It replaced the 3% digital asset tax. Some platforms already include it in the fee they show, in which case this line slightly overstates your costs.</p></details>
+      <details><summary>Which platforms can I use?</summary><p>Compare live offers on a P2P marketplace that supports M-PESA. Two services this page used to list are gone for individuals: Paxful has closed, and Yellow Card ended its consumer app at the end of 2025 to serve businesses only.</p></details>
+      <details><summary>Do I pay income tax when I am paid in USDT?</summary><p>Yes. Payment for work is income whatever currency it arrives in. Use its shilling value on the day you were paid, and see <a href="freelance-calc.html">the take-home calculator</a>.</p></details>
     </div>
-
-    <!-- Breakdown -->
-    <div class="card">
-      <div class="card-title">Step-by-Step Breakdown</div>
-      <table class="breakdown-table">
-        <tr>
-          <td>You send</td>
-          <td id="bd-input" style="text-align:right; font-weight:500">—</td>
-        </tr>
-        <tr class="deduction">
-          <td>Exchange fee</td>
-          <td id="bd-exchange-fee" style="text-align:right">—</td>
-        </tr>
-        <tr class="deduction">
-          <td>Withdrawal fee</td>
-          <td id="bd-withdrawal" style="text-align:right">—</td>
-        </tr>
-        <tr>
-          <td>USDT being converted</td>
-          <td id="bd-after" style="text-align:right; font-weight:500">—</td>
-        </tr>
-        <tr>
-          <td>P2P / Platform spread</td>
-          <td id="bd-spread" style="text-align:right; color:var(--warning)">—</td>
-        </tr>
-        <tr>
-          <td>Effective conversion rate</td>
-          <td id="bd-rate" style="text-align:right">—</td>
-        </tr>
-        <tr>
-          <td>Gross KES</td>
-          <td id="bd-gross-kes" style="text-align:right">—</td>
-        </tr>
-        <tr class="deduction">
-          <td>Excise duty (VASP fees)</td>
-          <td id="bd-excise" style="text-align:right">—</td>
-        </tr>
-        <tr class="total-row">
-          <td>Net KES (take-home)</td>
-          <td id="bd-net-kes" style="text-align:right">—</td>
-        </tr>
-      </table>
-    </div>
-
-    <!-- Platform comparison -->
-    <div class="card">
-      <div class="card-title">Platform Comparison — Same Amount</div>
-      <table class="compare-table">
-        <thead>
-          <tr>
-            <th>Platform</th>
-            <th style="text-align:right">You Receive (KES)</th>
-          </tr>
-        </thead>
-        <tbody id="compare-body"></tbody>
-      </table>
-      <p style="font-size:0.8rem; color:var(--text-muted); margin-top:1rem;">Based on typical P2P spreads. Actual rates vary by market conditions and available offers at time of trade.</p>
-    </div>
-
-    <div class="disclaimer">
-      <strong>⚠ Rates are indicative only.</strong> Live USDT/KES rate sourced from CoinGecko. P2P spreads are typical averages — actual rates on Binance P2P, Paxful, or Yellow Card vary by offer and time of day. Always confirm the final rate on the platform before completing a transfer. Not financial advice.
-    </div>
-
   </div>
-
+</section>
 </main>
 
-<footer>
-  <p>© 2026 EarnerTools · <a href="privacy-policy.html">Privacy Policy</a> · <a href="about.html">About</a></p>
+<a class="netbar" id="netbar" href="#slip"><span></span><b></b></a>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Estimates to help you plan, not tax or financial advice. Your figures are worked out in your browser and are not sent to us.</p>
+    <ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="privacy-policy.html">Privacy policy</a></li>
+      <li><a href="mailto:earnertools@outlook.com">Report a wrong figure</a></li>
+    </ul>
+  </div>
 </footer>
-<script src="js/theme.js"></script>
+<script src="js/core.js"></script>
+<script src="js/ui.js"></script>
 <script src="js/crypto.js"></script>
 </body>
 </html>
